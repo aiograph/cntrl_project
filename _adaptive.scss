@@ -1,0 +1,557 @@
+@media (max-width: 1150px) {
+    main {
+        .benefits {
+            &_container {
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                max-width: 704px;
+                width: 100%;
+                margin: 0 auto;
+                gap: 32px;
+                padding-bottom: 85px;
+                padding-top: 50px;
+
+                &_card {
+                    border: none;
+
+                    &:not(:last-child)::after {
+                        content: "1";
+                        position: none;
+                        right: 0;
+                        top: 22%;
+                        height: 124px;
+                        width: 0px;
+                        background-color: #FFFFFF80;
+                    }
+
+                    &--text {
+                        font-family: Montserrat;
+                        font-weight: 400;
+                        font-style: Regular;
+                        font-size: 14px;
+                        line-height: 100%;
+                        letter-spacing: -2%;
+                    }
+                }
+            }
+        }
+
+
+        .taste {
+            &--title {
+                font-family: Montserrat;
+                font-weight: 600;
+                font-style: SemiBold;
+                font-size: 24px;
+                line-height: 28px;
+                letter-spacing: -3%;
+                text-align: center;
+                text-transform: uppercase;
+                padding-bottom: 28px;
+            }
+
+            &--text {
+                font-family: Montserrat;
+                font-weight: 400;
+                font-size: 14px;
+                line-height: 18px;
+                letter-spacing: -2%;
+                text-align: center;
+                padding-bottom: 50px;
+            }
+
+            &_container {
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                max-width: 704px;
+                width: 100%;
+                margin: 0 auto;
+                gap: 32px;
+
+                &_card {
+                    max-width: 336px;
+                    width: 100%;
+
+                    &>img {
+                        width: 224px;
+                        padding: 0;
+                        margin-left: 56px;
+                        margin-top: 28px;
+                        margin-bottom: 25px;
+                    }
+
+                    &_overlay {
+                        background-color: #FAFAFA;
+                        padding-left: 28px;
+                        padding-right: 28px;
+                        padding-bottom: 28px;
+                        border-radius: 15px;
+                        max-width: 336px;
+
+                        position: absolute;
+                        left: 0;
+                        right: 0;
+                        bottom: 0;
+                        top: auto;
+                        height: 100%;
+                        width: 100%;
+
+                        &--text {
+                            font-family: Montserrat;
+                            font-weight: 400;
+                            font-size: 14px;
+                            line-height: 18px;
+                            letter-spacing: -2%;
+                            max-width: 279px;
+                        }
+                    }
+                }
+            }
+        }
+
+
+
+        .him {
+            padding-bottom: 61px;
+
+            &_container {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+            }
+
+            &--line {
+                display: none;
+            }
+        }
+
+
+
+        .slider {
+            align-items: start;
+
+            &--title {
+                margin: 0 auto;
+            }
+
+            &_dots {
+                margin: 0 auto;
+                margin-bottom: 100px;
+                margin-top: 32px;
+            }
+
+            .slider_carousel_track {
+                padding-left: 33px;
+            }
+        }
+
+
+
+        .tops {
+            padding-bottom: 100px;
+
+            &_container {
+                max-width: 704px;
+
+                &>img {
+                    max-width: 344px;
+                }
+
+                &--img3 {
+                    display: none;
+                }
+            }
+
+            &_info {
+                max-width: 704px;
+
+                &--text {
+                    font-family: Montserrat;
+                    font-weight: 400;
+                    font-style: Regular;
+                    font-size: 14px;
+                    line-height: 18px;
+                    letter-spacing: -2%;
+                    color: #111111;
+                    max-width: 306px;
+                }
+            }
+        }
+
+
+
+        .loved {
+            padding-bottom: 100px;
+
+            &--title {
+                padding-bottom: 50px;
+            }
+
+            .loved_carousel_track {
+                max-width: 704px;
+                margin: 0 auto;
+
+                &_card {
+                    max-width: 334px;
+                }
+            }
+        }
+
+
+        .treat {
+            max-width: 768px;
+            margin: 0 auto;
+
+            &_container {
+                background-image: url(imgs/chocolate-covered-cocoa-powder\ 1.png);
+                padding-top: 608px;
+                max-width: 624px;
+
+                &_line {
+                    display: none;
+                }
+            }
+        }
+
+        .new{
+            background-image: url(imgs/subb2.png);
+        }
+    }
+
+    body {
+
+        .header {
+            &_container {
+                max-width: 704px;
+            }
+
+            .header_container_lot_navigation {
+                display: none;
+            }
+
+            .header_container_lot_svgs {
+                display: none;
+            }
+
+            .header_container_lot {
+                max-width: 32px;
+                width: 100%;
+            }
+        }
+
+
+        .footer {
+            max-width: 768px;
+            margin: 0 auto;
+            &_main {
+                &_container {
+                    max-width: 704px;
+
+
+                    &--title {
+                        font-family: Montserrat;
+                        font-weight: 500;
+                        font-style: Medium;
+                        font-size: 28px;
+                        line-height: 34px;
+                        letter-spacing: -2%;
+                    }
+                }
+            }
+
+            &_bott {
+                &_container {
+                    max-width: 704px;
+                }
+            }
+        }
+    }
+
+    .burger {
+        display: block !important;
+        outline: none;
+        background: none;
+        border: none;
+    }
+}
+
+
+
+@media (max-width: 750px) {
+
+    html {
+        body {
+            .header {
+                &_container {
+                    max-width: 335px;
+                    padding: 0;
+                    padding-top: 20px;
+                    padding-bottom: 14px;
+                }
+
+
+            }
+
+            main {
+
+                .treat {
+
+                    &_container {
+                        background-image: url(imgs/phonebg.png);
+                        background-size: 100%;
+                        max-width: 295px;
+                        margin: 0 auto;
+                        padding-top: 200px;
+
+                        &--title {
+                            font-family: Montserrat;
+                            font-weight: 500;
+                            font-size: 20px;
+                            line-height: 24px;
+                            letter-spacing: -3%;
+                            color: #FFFFFF;
+                            padding-left: 20px;
+                            padding-bottom: 32px;
+                            max-width: 299px;
+                        }
+
+                        &_menu {
+                            padding-left: 15px;
+                            flex-direction: column;
+                            padding-right: 0px;
+                            padding-bottom: 30px;
+
+                            &_btns {
+                                padding-bottom: 32px;
+                                &--ylw {
+                                    font-family: Montserrat;
+                                    font-weight: 600;
+                                    font-size: 14px;
+                                    line-height: 100%;
+                                    letter-spacing: 0%;
+                                    padding: 12px 24px;
+                                }
+
+                                &--opc {
+                                    font-family: Montserrat;
+                                    font-weight: 600;
+                                    font-size: 14px;
+                                    line-height: 100%;
+                                    letter-spacing: 0%;
+                                    padding: 12px 24px;
+                                }
+                            }
+                        }
+                    }
+                }
+
+
+                .benefits{
+                    max-width: 375px;
+                    margin: 0 auto;
+                    margin-top: 72px;
+
+                    &_container{
+                        max-width: 335px;
+                        width: 100%;
+                        margin: 0 auto;
+                        grid-template-columns: 1fr;
+                        gap: 38px;
+                        padding: 20px 0 20px 0;
+                    }
+                }
+
+
+                .taste{
+                    padding-top: 72px;
+                    padding-bottom: 72px;
+
+                    &--title{
+                        font-family: Montserrat;
+                        font-weight: 600;
+                        font-style: SemiBold;
+                        font-size: 20px;
+                        line-height: 24px;
+                        letter-spacing: -3%;
+                        text-align: center;
+                        text-transform: uppercase;
+                        padding-bottom: 24px;
+                        max-width: 283px;
+                    }
+
+                    &--text{
+                        font-family: Montserrat;
+                        font-weight: 400;
+                        font-size: 14px;
+                        line-height: 18px;
+                        letter-spacing: -2%;
+                        text-align: center;
+                        max-width: 335px;
+                        padding-bottom: 32px;
+                    }
+
+                    &_container{
+                        grid-template-columns: 1fr;
+                        max-width: 335px;
+                        margin: 0 auto;
+                        gap: 20px;
+                    }
+                }
+
+
+                .him{
+                    &_container{
+                        &_img{
+                            &--img{
+                                display: none;
+                            }
+
+                            &--img2{
+                                display: block !important;
+                            }
+
+                            & > svg{
+                                top: 233px;
+                                left: 150px;
+                                width: 35px;
+                                height: 35px;
+                                cursor: pointer;
+                            }
+                        }
+
+                        &_text{
+                            max-width: 307px;
+                            margin: 0 auto;
+                        }
+                    }
+                }
+
+
+                .tops{
+                    padding-bottom: 72px;
+
+                    &--title{
+                        padding-bottom: 32px;
+                    }
+
+                    &_container{
+                        flex-direction: column;
+                        max-width: 335px;
+                        width: 100%;
+                        gap: 20px;
+                        margin: 0 auto;
+
+                        &--text{
+                            display: block;
+                        }
+                    }
+
+                    &_info{
+                        &--text{
+                            display: none;
+                        }
+
+                        &--btn{
+                            margin: 0 auto;
+                        }
+                    }
+                }
+
+
+                .new{
+                    background-image: url(imgs/subb3.png);
+
+                    &--title{
+                        font-family: Montserrat;
+                        font-weight: 600;
+                        font-style: SemiBold;
+                        font-size: 20px;
+                        line-height: 24px;
+                        letter-spacing: -3%;
+                        text-align: center;
+                        text-transform: uppercase;
+                        padding-bottom: 24px;
+                        max-width: 291px;
+                        padding-top: 62px;
+                    }
+
+                    &--text{
+                        font-family: Montserrat;
+                        font-weight: 400;
+                        font-style: Regular;
+                        font-size: 14px;
+                        line-height: 18px;
+                        letter-spacing: -2%;
+                        text-align: center;
+                        max-width: 326px;
+                    }
+
+                    &--btn{
+                        margin-bottom: 58px;
+                    }
+                }
+
+
+
+
+
+            }
+
+
+            .footer {
+                max-width: 375px;
+                margin: 0 auto;
+
+                &_main{
+                    padding-top: 32px;
+
+                    &_container{
+                        flex-direction: column;
+                        max-width: 335px;
+                        width: 100%;
+                        margin: 0 auto;
+
+                        &--title{
+                            font-family: Montserrat;
+                            font-weight: 500;
+                            font-style: Medium;
+                            font-size: 24px;
+                            line-height: 28px;
+                            letter-spacing: -2%;
+                            max-width: 300px;
+                            padding-bottom: 32px;
+                        }
+
+                        &_textsvg{
+                            max-width: 335px;
+
+                            &_svg{
+                                max-width: 58px;
+
+                                & > svg{
+                                    width: 22px;
+                                    height: 22px;
+                                }
+                            }
+                        }
+                    }
+                }
+
+                &_bott{
+                    padding-top: 32px;
+
+                    &_container{
+                        max-width: 335px;
+                        margin: 0 auto;
+
+                        &_text{
+                            flex-direction: column;
+                            gap: 18px;
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+}
